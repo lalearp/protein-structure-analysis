@@ -1,1 +1,2 @@
 # protein-structure-analysis
+A Python-based tool for analyzing and visualizing protein structures from PDB files. It extracts structural data, computes geometric and secondary structure properties, and visualizes proteins in 3D using py3Dmol. The demo uses the lysozyme protein (PDB ID: 1LYZ), known for its antibacterial properties. Ideal for structural biology, drug design, and bioinformatics education. Runs smoothly in environments like Google Colab with minimal setup.
